@@ -6,7 +6,7 @@
 
 This repository contains an end‑to‑end predictive analytics project using the **UCI Heart Disease Dataset**. The goal is to build an interpretable machine learning model to predict whether a patient has heart disease based on clinical indicators.
 
-**Dataset:** Open UCI Heart Disease dataset — patient clinical attributes and diagnosis label. :contentReference[oaicite:3]{index=3}
+**Dataset:** Open UCI Heart Disease dataset — patient clinical attributes and diagnosis label.
 
 ## 🧩 Key Business Questions
 
@@ -39,6 +39,7 @@ This repository contains an end‑to‑end predictive analytics project using th
 
 1. Clone repo  
 ```bash
-git clone https://github.com/<your‑username>/healthcare‑heartdisease‑project.git
-cd healthcare‑heartdisease‑project
+git clone https://github.com/Mishra95Saket/Heart-Disease-Prediction.git
+cd Heart-Disease-Prediction
+```
 
