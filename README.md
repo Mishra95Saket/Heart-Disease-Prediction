@@ -24,22 +24,26 @@ This repository contains an end‑to‑end predictive analytics project using th
 
 ## 🗃️ Repository Breakdown
 
-- `data/`: stores raw data (`heart.csv`)
-- `src/`: Python scripts for each part of the pipeline
-- `notebooks/`: exploratory data analysis and visualization
-- `requirements.txt` & `environment.yml`: environment setup
+- `source/`: Python scripts that load, prepare, model, evaluate and plot the data
+- `environment.yaml`: Conda environment
+
+The dataset isn't included. The scripts expect it at `data/heart.csv`, with the diagnosis in a column called `target`.
 
 ## 🧰 Tech Stack
 
 - Python (pandas, scikit‑learn, matplotlib, seaborn)
-- Machine Learning: Logistic Regression, Random Forest, XGBoost
-- EDA & Visualization
+- Machine learning: Random Forest, tested on a held‑out 20% of patients
+- Visualization: a correlation heatmap
 
 ## 🚀 Quick Start
 
-1. Clone repo  
 ```bash
 git clone https://github.com/Mishra95Saket/Heart-Disease-Prediction.git
 cd Heart-Disease-Prediction
+conda env create -f environment.yaml
+conda activate healthcare_ds
+python source/preprocess.py
+python source/model_train.py
+python source/evaluate.py
+python source/visualize.py
 ```
-
